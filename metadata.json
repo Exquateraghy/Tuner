@@ -1,0 +1,6 @@
+{
+  "name": "Tuner Pro",
+  "description": "Clinical precision instrument tuner with real-time pitch detection, reference pitch calibration, and instrument profiles.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
